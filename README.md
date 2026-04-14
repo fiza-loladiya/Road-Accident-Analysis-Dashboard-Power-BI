@@ -1,6 +1,9 @@
 # Road Accident Analysis Dashboard
 
 ## Overview
+
+![Road Accident Analysis Dashboard](Road%20Analysis%20Dashboard.png)
+
 This project is a **Power BI dashboard** built to analyze road accident and casualty trends.  
 It helps understand accident severity, vehicle involvement, road type impact, location-wise casualties, and the effect of weather and road surface conditions.
 
